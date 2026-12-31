@@ -1,36 +1,35 @@
 {
   "id": "uber_transit",
-  "title": "Uber no Trânsito",
-  "subtitle": "Confirmação e desvio",
-  "context": "Você acabou de entrar no carro à noite no Rio. Confirme seu destino e responda quando o motorista sugerir cortar caminho.",
+  "title": "No Uber",
+  "subtitle": "Confirmar, mudar o caminho e descer",
+  "context": "Você pediu um carro à noite. Confirme a corrida, responda ao motorista e avise onde quer descer.",
   "emoji": "🚗",
   "cards": [
     {
       "id": "uber_01",
       "deckId": "uber_transit",
       "speaker": "Motorista",
-      "promptPt": "Boa noite! Confirma seu nome e o destino pra mim?",
-      "promptEn": "Good evening! Can you confirm your name and destination for me?",
+      "promptPt": "Boa noite! É você que vai pro centro?",
+      "promptEn": "Good evening! Are you the one going downtown?",
       "audioKey": "uber_01_prompt",
-      "targetPt": "Isso, sou eu. Pode seguir pela Avenida Atlântica, por favor",
+      "targetPt": "Isso, sou eu. Boa noite!",
       "acceptedVariants": [
-        "Sim, sou eu. Pode ir pela Avenida Atlântica, por favor",
-        "Isso mesmo, pode seguir pela Avenida Atlântica",
-        "Pode seguir pela Avenida Atlântica, por favor"
+        "Isso, sou eu!",
+        "Sou eu, boa noite!",
+        "Sim, sou eu. Boa noite!",
+        "Isso mesmo, boa noite!",
+        "Boa noite! Sou eu sim"
       ],
       "tapToBuildChunks": [
-        "Isso, sou eu.",
-        "Pode seguir",
-        "pela Avenida",
-        "Atlântica,",
-        "por favor"
+        "Isso,",
+        "sou eu.",
+        "Boa noite!"
       ],
       "distractorChunks": [
-        "na próxima",
-        "pode parar",
-        "vire à esquerda"
+        "é ela",
+        "Bom dia!"
       ],
-      "hintEn": "Confirm it's you and ask to head along Avenida Atlântica.",
+      "hintEn": "Confirm it's you and say good evening.",
       "difficulty": 1,
       "curveballNextId": "uber_02"
     },
@@ -38,30 +37,139 @@
       "id": "uber_02",
       "deckId": "uber_transit",
       "speaker": "Motorista",
-      "promptPt": "A Avenida Atlântica tá toda travada hoje. Tudo bem cortar por dentro?",
-      "promptEn": "Avenida Atlântica is completely jammed today. Is it okay to cut through the side streets?",
+      "promptPt": "O trânsito tá todo parado hoje. Posso ir por outro caminho?",
+      "promptEn": "Traffic is at a standstill today. Can I go another way?",
       "audioKey": "uber_02_curveball",
-      "targetPt": "Tranquilo, pode pegar o caminho mais rápido mesmo",
+      "targetPt": "Pode ir pelo caminho mais rápido",
       "acceptedVariants": [
-        "Pode sim, pega o caminho mais rápido",
-        "Tudo bem, pode ir pelo caminho mais rápido",
-        "Sem problema, pode cortar por dentro mesmo"
+        "Pode sim, pelo caminho mais rápido",
+        "Pode ir pelo mais rápido",
+        "Pode sim, sem problema",
+        "Tudo bem, pode ir",
+        "Tranquilo, pode ir",
+        "Claro, pode ir"
       ],
       "tapToBuildChunks": [
-        "Tranquilo,",
-        "pode pegar",
-        "o caminho",
-        "mais rápido",
-        "mesmo"
+        "Pode ir",
+        "pelo caminho",
+        "mais rápido"
       ],
       "distractorChunks": [
-        "prefiro esperar",
-        "pode cancelar",
-        "bem devagar"
+        "mais caro",
+        "pode parar"
       ],
-      "hintEn": "Tell the driver it's chill and to take the fastest route.",
+      "hintEn": "Tell the driver to take the fastest route.",
       "difficulty": 2,
       "isCurveball": true
+    },
+    {
+      "id": "uber_03",
+      "deckId": "uber_transit",
+      "speaker": "Motorista",
+      "promptPt": "O ar condicionado tá bom assim?",
+      "promptEn": "Is the air conditioning okay like this?",
+      "audioKey": "uber_03_prompt",
+      "targetPt": "Tá bom assim, obrigado",
+      "acceptedVariants": [
+        "Tá ótimo assim, obrigado",
+        "Tá bom assim",
+        "Pode deixar assim",
+        "Pode diminuir um pouco, por favor",
+        "Está bom assim, obrigado"
+      ],
+      "tapToBuildChunks": [
+        "Tá bom",
+        "assim,",
+        "obrigado"
+      ],
+      "distractorChunks": [
+        "muito caro",
+        "aqui"
+      ],
+      "hintEn": "Say it's good like this, thanks.",
+      "difficulty": 1
+    },
+    {
+      "id": "uber_04",
+      "deckId": "uber_transit",
+      "speaker": "Motorista",
+      "promptPt": "É aqui na frente ou mais pra lá?",
+      "promptEn": "Is it right up here or further along?",
+      "audioKey": "uber_04_prompt",
+      "targetPt": "Pode parar aqui, por favor",
+      "acceptedVariants": [
+        "Pode parar aqui",
+        "É aqui mesmo, obrigado",
+        "Aqui tá bom, obrigado",
+        "É mais pra frente, por favor",
+        "Pode parar ali na frente, por favor"
+      ],
+      "tapToBuildChunks": [
+        "Pode",
+        "parar aqui,",
+        "por favor"
+      ],
+      "distractorChunks": [
+        "seguir",
+        "na próxima"
+      ],
+      "hintEn": "Ask to stop here, please.",
+      "difficulty": 1,
+      "curveballNextId": "uber_05"
+    },
+    {
+      "id": "uber_05",
+      "deckId": "uber_transit",
+      "speaker": "Motorista",
+      "promptPt": "Aqui não dá pra parar. Pode ser na esquina?",
+      "promptEn": "I can't stop here. Is the corner okay?",
+      "audioKey": "uber_05_curveball",
+      "targetPt": "Pode ser, sem problema",
+      "acceptedVariants": [
+        "Pode ser sim",
+        "Pode ser na esquina",
+        "Sem problema, pode ser",
+        "Tudo bem, pode ser",
+        "Pode sim, sem problema"
+      ],
+      "tapToBuildChunks": [
+        "Pode ser,",
+        "sem problema"
+      ],
+      "distractorChunks": [
+        "não quero",
+        "sem gás"
+      ],
+      "hintEn": "Say that's fine, no problem.",
+      "difficulty": 1,
+      "isCurveball": true
+    },
+    {
+      "id": "uber_06",
+      "deckId": "uber_transit",
+      "speaker": "Motorista",
+      "promptPt": "Prontinho, chegamos!",
+      "promptEn": "All set, we're here!",
+      "audioKey": "uber_06_prompt",
+      "targetPt": "Valeu, bom trabalho!",
+      "acceptedVariants": [
+        "Obrigado, bom trabalho!",
+        "Valeu, boa noite!",
+        "Obrigado, boa noite!",
+        "Muito obrigado, boa noite!",
+        "Obrigada, bom trabalho!",
+        "Valeu, obrigado!"
+      ],
+      "tapToBuildChunks": [
+        "Valeu,",
+        "bom trabalho!"
+      ],
+      "distractorChunks": [
+        "bom dia",
+        "desculpa"
+      ],
+      "hintEn": "Thank the driver and wish them a good shift.",
+      "difficulty": 1
     }
   ]
 }

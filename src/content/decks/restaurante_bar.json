@@ -1,0 +1,176 @@
+{
+  "id": "restaurante_bar",
+  "title": "Restaurante e Bar",
+  "subtitle": "Da mesa até a conta",
+  "context": "Você saiu para comer. Peça uma mesa, escolha a bebida, ache o banheiro e feche a conta.",
+  "emoji": "🍽️",
+  "cards": [
+    {
+      "id": "restaurante_01",
+      "deckId": "restaurante_bar",
+      "speaker": "Garçom",
+      "promptPt": "Boa noite! Mesa pra quantas pessoas?",
+      "promptEn": "Good evening! Table for how many?",
+      "audioKey": "restaurante_01_prompt",
+      "targetPt": "Mesa pra dois, por favor",
+      "acceptedVariants": [
+        "Mesa pra 2, por favor",
+        "Pra dois, por favor",
+        "Uma mesa pra dois, por favor",
+        "Pra duas pessoas, por favor",
+        "Pra 2 pessoas, por favor",
+        "Só pra mim, por favor"
+      ],
+      "tapToBuildChunks": [
+        "Mesa",
+        "pra dois,",
+        "por favor"
+      ],
+      "distractorChunks": [
+        "pra viagem",
+        "a conta"
+      ],
+      "hintEn": "Ask for a table for two.",
+      "difficulty": 1
+    },
+    {
+      "id": "restaurante_02",
+      "deckId": "restaurante_bar",
+      "speaker": "Garçom",
+      "promptPt": "Já querem pedir?",
+      "promptEn": "Are you ready to order?",
+      "audioKey": "restaurante_02_prompt",
+      "targetPt": "Só um minutinho, por favor",
+      "acceptedVariants": [
+        "Só um minuto, por favor",
+        "Ainda não, só um minutinho",
+        "Só um momento, por favor",
+        "Pode trazer o cardápio, por favor?",
+        "Queremos sim, por favor"
+      ],
+      "tapToBuildChunks": [
+        "Só um",
+        "minutinho,",
+        "por favor"
+      ],
+      "distractorChunks": [
+        "a conta",
+        "na chapa"
+      ],
+      "hintEn": "Ask for just a minute.",
+      "difficulty": 1
+    },
+    {
+      "id": "restaurante_03",
+      "deckId": "restaurante_bar",
+      "speaker": "Garçom",
+      "promptPt": "E pra beber, o que vai ser?",
+      "promptEn": "And to drink, what will it be?",
+      "audioKey": "restaurante_03_prompt",
+      "targetPt": "Uma água sem gás, por favor",
+      "acceptedVariants": [
+        "Uma água com gás, por favor",
+        "Uma água, por favor",
+        "Uma cerveja, por favor",
+        "Um suco de laranja, por favor",
+        "Me vê uma água sem gás, por favor",
+        "Quero uma água sem gás, por favor"
+      ],
+      "tapToBuildChunks": [
+        "Uma água",
+        "sem gás,",
+        "por favor"
+      ],
+      "distractorChunks": [
+        "sem açúcar",
+        "um café"
+      ],
+      "hintEn": "Order a still water.",
+      "difficulty": 1,
+      "curveballNextId": "restaurante_04"
+    },
+    {
+      "id": "restaurante_04",
+      "deckId": "restaurante_bar",
+      "speaker": "Garçom",
+      "promptPt": "Só tem com gás, pode ser?",
+      "promptEn": "We only have sparkling, is that okay?",
+      "audioKey": "restaurante_04_curveball",
+      "targetPt": "Pode ser, sim",
+      "acceptedVariants": [
+        "Pode ser!",
+        "Pode ser, obrigado",
+        "Tudo bem, pode ser",
+        "Sem problema",
+        "Pode sim",
+        "Não, obrigado"
+      ],
+      "tapToBuildChunks": [
+        "Pode",
+        "ser,",
+        "sim"
+      ],
+      "distractorChunks": [
+        "não",
+        "quero"
+      ],
+      "hintEn": "Say sure, that works. \"Pode ser\" is the everyday yes to a suggestion.",
+      "difficulty": 1,
+      "isCurveball": true
+    },
+    {
+      "id": "restaurante_05",
+      "deckId": "restaurante_bar",
+      "speaker": "Garçom",
+      "promptPt": "Tá tudo certo por aqui?",
+      "promptEn": "Is everything all right here?",
+      "audioKey": "restaurante_05_prompt",
+      "targetPt": "Tudo ótimo! Onde fica o banheiro?",
+      "acceptedVariants": [
+        "Onde fica o banheiro?",
+        "Onde é o banheiro?",
+        "Tudo certo, onde fica o banheiro?",
+        "Por favor, onde fica o banheiro?",
+        "Tudo ótimo, obrigado"
+      ],
+      "tapToBuildChunks": [
+        "Tudo ótimo!",
+        "Onde fica",
+        "o banheiro?"
+      ],
+      "distractorChunks": [
+        "o metrô?",
+        "Quanto custa"
+      ],
+      "hintEn": "Say all great, and ask where the bathroom is.",
+      "difficulty": 1
+    },
+    {
+      "id": "restaurante_06",
+      "deckId": "restaurante_bar",
+      "speaker": "Garçom",
+      "promptPt": "Vão querer mais alguma coisa?",
+      "promptEn": "Would you like anything else?",
+      "audioKey": "restaurante_06_prompt",
+      "targetPt": "Não, obrigado. A conta, por favor",
+      "acceptedVariants": [
+        "A conta, por favor",
+        "Só a conta, por favor",
+        "Pode trazer a conta, por favor?",
+        "Pode fechar a conta, por favor?",
+        "Não, obrigada. A conta, por favor"
+      ],
+      "tapToBuildChunks": [
+        "Não, obrigado.",
+        "A conta,",
+        "por favor"
+      ],
+      "distractorChunks": [
+        "O cardápio",
+        "mais uma"
+      ],
+      "hintEn": "Say no thanks, and ask for the check.",
+      "difficulty": 1
+    }
+  ]
+}

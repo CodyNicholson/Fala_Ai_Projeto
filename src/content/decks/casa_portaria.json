@@ -1,0 +1,176 @@
+{
+  "id": "casa_portaria",
+  "title": "Portaria e Entregas",
+  "subtitle": "Porteiro, delivery e vizinhos",
+  "context": "Morar ou se hospedar num prédio tem suas conversas. Fale com o porteiro, o entregador, o vizinho e o técnico.",
+  "emoji": "📦",
+  "cards": [
+    {
+      "id": "casa_01",
+      "deckId": "casa_portaria",
+      "speaker": "Porteiro",
+      "promptPt": "Boa tarde! Vai em qual apartamento?",
+      "promptEn": "Good afternoon! Which apartment are you going to?",
+      "audioKey": "casa_01_prompt",
+      "targetPt": "Vou no apartamento da Ana",
+      "acceptedVariants": [
+        "No apartamento da Ana, por favor",
+        "Vou na casa da Ana",
+        "Boa tarde! Vou no apartamento da Ana",
+        "Vou para o apartamento da Ana",
+        "Eu moro aqui"
+      ],
+      "tapToBuildChunks": [
+        "Vou no",
+        "apartamento",
+        "da Ana"
+      ],
+      "distractorChunks": [
+        "na padaria",
+        "do metrô"
+      ],
+      "hintEn": "Say you're going to Ana's apartment.",
+      "difficulty": 1,
+      "curveballNextId": "casa_02"
+    },
+    {
+      "id": "casa_02",
+      "deckId": "casa_portaria",
+      "speaker": "Porteiro",
+      "promptPt": "Ela não tá atendendo. Quer esperar?",
+      "promptEn": "She's not answering. Do you want to wait?",
+      "audioKey": "casa_02_curveball",
+      "targetPt": "Vou ligar pra ela, obrigado",
+      "acceptedVariants": [
+        "Vou ligar pra ela",
+        "Vou mandar mensagem pra ela",
+        "Tudo bem, eu espero",
+        "Eu espero, sem problema",
+        "Espero sim, obrigado",
+        "Vou ligar para ela, obrigado"
+      ],
+      "tapToBuildChunks": [
+        "Vou ligar",
+        "pra ela,",
+        "obrigado"
+      ],
+      "distractorChunks": [
+        "pra mim",
+        "Vou embora"
+      ],
+      "hintEn": "Say you'll call her, thanks.",
+      "difficulty": 2,
+      "isCurveball": true
+    },
+    {
+      "id": "casa_03",
+      "deckId": "casa_portaria",
+      "speaker": "Entregador",
+      "promptPt": "Oi, entrega! Pode descer pra pegar?",
+      "promptEn": "Hi, delivery! Can you come down to get it?",
+      "audioKey": "casa_03_prompt",
+      "targetPt": "Já tô descendo!",
+      "acceptedVariants": [
+        "Tô descendo!",
+        "Já vou descer!",
+        "Já estou descendo!",
+        "Já vou, só um minuto",
+        "Só um minuto, tô descendo",
+        "Pode deixar na portaria, por favor"
+      ],
+      "tapToBuildChunks": [
+        "Já",
+        "tô",
+        "descendo!"
+      ],
+      "distractorChunks": [
+        "saindo",
+        "não"
+      ],
+      "hintEn": "Say you're on your way down.",
+      "difficulty": 1
+    },
+    {
+      "id": "casa_04",
+      "deckId": "casa_portaria",
+      "speaker": "Porteiro",
+      "promptPt": "Chegou uma encomenda pra você.",
+      "promptEn": "A package arrived for you.",
+      "audioKey": "casa_04_prompt",
+      "targetPt": "Obrigado, já vou buscar",
+      "acceptedVariants": [
+        "Valeu, já vou buscar",
+        "Tá bom, já vou buscar",
+        "Já vou aí, obrigado",
+        "Vou pegar agora, obrigado",
+        "Obrigada, já vou buscar"
+      ],
+      "tapToBuildChunks": [
+        "Obrigado,",
+        "já vou",
+        "buscar"
+      ],
+      "distractorChunks": [
+        "pagar",
+        "não vou"
+      ],
+      "hintEn": "Say thanks, you'll go get it now.",
+      "difficulty": 1
+    },
+    {
+      "id": "casa_05",
+      "deckId": "casa_portaria",
+      "speaker": "Vizinha",
+      "promptPt": "Desculpa incomodar, mas o som tá um pouco alto.",
+      "promptEn": "Sorry to bother you, but the music is a bit loud.",
+      "audioKey": "casa_05_prompt",
+      "targetPt": "Desculpa, vou abaixar agora",
+      "acceptedVariants": [
+        "Foi mal, vou abaixar",
+        "Desculpa, vou abaixar",
+        "Desculpa, já vou abaixar",
+        "Foi mal, já vou abaixar",
+        "Desculpe, vou abaixar agora"
+      ],
+      "tapToBuildChunks": [
+        "Desculpa,",
+        "vou abaixar",
+        "agora"
+      ],
+      "distractorChunks": [
+        "aumentar",
+        "amanhã"
+      ],
+      "hintEn": "Apologize and say you'll turn it down now.",
+      "difficulty": 2
+    },
+    {
+      "id": "casa_06",
+      "deckId": "casa_portaria",
+      "speaker": "Técnico",
+      "promptPt": "Bom dia! Qual é o problema?",
+      "promptEn": "Good morning! What's the problem?",
+      "audioKey": "casa_06_prompt",
+      "targetPt": "A internet não tá funcionando",
+      "acceptedVariants": [
+        "A internet não está funcionando",
+        "Não tá funcionando",
+        "Tô sem internet",
+        "A internet caiu",
+        "A internet parou de funcionar",
+        "Bom dia! A internet não tá funcionando"
+      ],
+      "tapToBuildChunks": [
+        "A internet",
+        "não tá",
+        "funcionando"
+      ],
+      "distractorChunks": [
+        "A água",
+        "tá ótima"
+      ],
+      "hintEn": "Say the internet isn't working. Swap in anything that breaks.",
+      "difficulty": 1
+    }
+  ]
+}

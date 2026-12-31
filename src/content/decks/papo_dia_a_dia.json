@@ -1,0 +1,175 @@
+{
+  "id": "papo_dia_a_dia",
+  "title": "Papo do Dia a Dia",
+  "subtitle": "Tempo, trabalho e fim de semana",
+  "context": "No elevador, no trabalho ou na fila, brasileiro puxa conversa. Entre no papo.",
+  "emoji": "🗣️",
+  "cards": [
+    {
+      "id": "papo_01",
+      "deckId": "papo_dia_a_dia",
+      "speaker": "Colega",
+      "promptPt": "Nossa, que calor hoje, né?",
+      "promptEn": "Wow, so hot today, right?",
+      "audioKey": "papo_01_prompt",
+      "targetPt": "Pois é, tá muito quente!",
+      "acceptedVariants": [
+        "Pois é, muito calor!",
+        "Nem me fala!",
+        "Verdade, tá muito quente!",
+        "Tá mesmo, muito quente!",
+        "Pois é, está muito quente!",
+        "Pois é, que calor!"
+      ],
+      "tapToBuildChunks": [
+        "Pois é,",
+        "tá",
+        "muito quente!"
+      ],
+      "distractorChunks": [
+        "muito frio",
+        "de nada"
+      ],
+      "hintEn": "Agree that it's really hot.",
+      "difficulty": 1
+    },
+    {
+      "id": "papo_02",
+      "deckId": "papo_dia_a_dia",
+      "speaker": "Colega",
+      "promptPt": "E aí, como foi o fim de semana?",
+      "promptEn": "So, how was your weekend?",
+      "audioKey": "papo_02_prompt",
+      "targetPt": "Foi ótimo, e o seu?",
+      "acceptedVariants": [
+        "Foi bom, e o seu?",
+        "Foi muito bom, e o seu?",
+        "Foi tranquilo, e o seu?",
+        "Foi legal, e o seu?"
+      ],
+      "tapToBuildChunks": [
+        "Foi ótimo,",
+        "e o seu?"
+      ],
+      "distractorChunks": [
+        "e a conta?",
+        "vai ser"
+      ],
+      "hintEn": "Say it was great and ask about theirs.",
+      "difficulty": 1,
+      "curveballNextId": "papo_03"
+    },
+    {
+      "id": "papo_03",
+      "deckId": "papo_dia_a_dia",
+      "speaker": "Colega",
+      "promptPt": "Foi bom, fui à praia. E você, fez o quê?",
+      "promptEn": "It was good, I went to the beach. What did you do?",
+      "audioKey": "papo_03_curveball",
+      "targetPt": "Fiquei em casa, descansei um pouco",
+      "acceptedVariants": [
+        "Fiquei em casa descansando",
+        "Fiquei em casa",
+        "Saí com uns amigos",
+        "Não fiz nada demais",
+        "Fui à praia também"
+      ],
+      "tapToBuildChunks": [
+        "Fiquei",
+        "em casa,",
+        "descansei",
+        "um pouco"
+      ],
+      "distractorChunks": [
+        "na praia",
+        "trabalhei"
+      ],
+      "hintEn": "Say you stayed home and rested a bit.",
+      "difficulty": 2,
+      "isCurveball": true
+    },
+    {
+      "id": "papo_04",
+      "deckId": "papo_dia_a_dia",
+      "speaker": "Vizinha",
+      "promptPt": "Você trabalha com o quê?",
+      "promptEn": "What do you do for work?",
+      "audioKey": "papo_04_prompt",
+      "targetPt": "Trabalho numa empresa, e você?",
+      "acceptedVariants": [
+        "Trabalho com tecnologia, e você?",
+        "Trabalho em casa, e você?",
+        "Sou professor, e você?",
+        "Eu estudo, e você?",
+        "Trabalho em uma empresa, e você?"
+      ],
+      "tapToBuildChunks": [
+        "Trabalho",
+        "numa empresa,",
+        "e você?"
+      ],
+      "distractorChunks": [
+        "na praia",
+        "Estudo"
+      ],
+      "hintEn": "Say you work at a company, and ask back.",
+      "difficulty": 1
+    },
+    {
+      "id": "papo_05",
+      "deckId": "papo_dia_a_dia",
+      "speaker": "Colega",
+      "promptPt": "Já almoçou? Quer ir comigo?",
+      "promptEn": "Have you had lunch yet? Want to come with me?",
+      "audioKey": "papo_05_prompt",
+      "targetPt": "Vamos! Tô com fome",
+      "acceptedVariants": [
+        "Bora! Tô com fome",
+        "Vamos sim!",
+        "Vamos, estou com fome",
+        "Quero sim, vamos!",
+        "Agora não posso, obrigado",
+        "Hoje não dá, valeu"
+      ],
+      "tapToBuildChunks": [
+        "Vamos!",
+        "Tô",
+        "com fome"
+      ],
+      "distractorChunks": [
+        "com sono",
+        "Tchau!"
+      ],
+      "hintEn": "Say let's go, you're hungry.",
+      "difficulty": 1,
+      "curveballNextId": "papo_06"
+    },
+    {
+      "id": "papo_06",
+      "deckId": "papo_dia_a_dia",
+      "speaker": "Colega",
+      "promptPt": "Abriu um lugar novo aqui do lado. O que você acha?",
+      "promptEn": "A new place opened next door. What do you think?",
+      "audioKey": "papo_06_curveball",
+      "targetPt": "Boa ideia, vamos lá!",
+      "acceptedVariants": [
+        "Acho uma boa ideia",
+        "Boa ideia, vamos!",
+        "Acho ótimo!",
+        "Por mim, tudo bem",
+        "Pode ser, vamos lá!"
+      ],
+      "tapToBuildChunks": [
+        "Boa ideia,",
+        "vamos lá!"
+      ],
+      "distractorChunks": [
+        "foi mal",
+        "até amanhã"
+      ],
+      "hintEn": "Say good idea, let's go.",
+      "difficulty": 1,
+      "isCurveball": true
+    }
+  ]
+}

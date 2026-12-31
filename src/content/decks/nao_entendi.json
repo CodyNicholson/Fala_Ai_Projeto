@@ -1,0 +1,174 @@
+{
+  "id": "nao_entendi",
+  "title": "Não Entendi!",
+  "subtitle": "Quando você se perde na conversa",
+  "context": "Falaram rápido demais ou usaram uma palavra nova. Peça ajuda sem trocar para o inglês.",
+  "emoji": "🙋",
+  "cards": [
+    {
+      "id": "nao_entendi_01",
+      "deckId": "nao_entendi",
+      "speaker": "Atendente",
+      "promptPt": "É pra viagem ou vai comer aqui?",
+      "promptEn": "Is it to go or will you eat here?",
+      "audioKey": "nao_entendi_01_prompt",
+      "targetPt": "Desculpa, não entendi. Pode repetir?",
+      "acceptedVariants": [
+        "Não entendi, pode repetir?",
+        "Desculpa, pode repetir?",
+        "Pode repetir, por favor?",
+        "Desculpe, não entendi. Pode repetir?",
+        "Como é? Pode repetir?"
+      ],
+      "tapToBuildChunks": [
+        "Desculpa,",
+        "não entendi.",
+        "Pode repetir?"
+      ],
+      "distractorChunks": [
+        "Pode pagar?",
+        "não quero"
+      ],
+      "hintEn": "Say sorry, you didn't get it, and ask them to repeat.",
+      "difficulty": 1,
+      "curveballNextId": "nao_entendi_02"
+    },
+    {
+      "id": "nao_entendi_02",
+      "deckId": "nao_entendi",
+      "speaker": "Atendente",
+      "promptPt": "Perguntei se é pra viagem ou se você vai comer aqui mesmo.",
+      "promptEn": "I asked if it's to go or if you're going to eat right here.",
+      "audioKey": "nao_entendi_02_curveball",
+      "targetPt": "Pode falar mais devagar, por favor?",
+      "acceptedVariants": [
+        "Fala mais devagar, por favor",
+        "Você pode falar mais devagar?",
+        "Mais devagar, por favor",
+        "Pode falar mais devagar?"
+      ],
+      "tapToBuildChunks": [
+        "Pode falar",
+        "mais devagar,",
+        "por favor?"
+      ],
+      "distractorChunks": [
+        "mais alto",
+        "mais rápido"
+      ],
+      "hintEn": "Ask them to speak more slowly, please.",
+      "difficulty": 1,
+      "isCurveball": true
+    },
+    {
+      "id": "nao_entendi_03",
+      "deckId": "nao_entendi",
+      "speaker": "Passageiro",
+      "promptPt": "Você fala português?",
+      "promptEn": "Do you speak Portuguese?",
+      "audioKey": "nao_entendi_03_prompt",
+      "targetPt": "Falo um pouco, tô aprendendo",
+      "acceptedVariants": [
+        "Um pouco, tô aprendendo",
+        "Falo um pouco, estou aprendendo",
+        "Falo um pouquinho",
+        "Só um pouco",
+        "Falo sim, um pouco"
+      ],
+      "tapToBuildChunks": [
+        "Falo",
+        "um pouco,",
+        "tô aprendendo"
+      ],
+      "distractorChunks": [
+        "muito bem",
+        "não falo"
+      ],
+      "hintEn": "Say you speak a little and you're learning.",
+      "difficulty": 1
+    },
+    {
+      "id": "nao_entendi_04",
+      "deckId": "nao_entendi",
+      "speaker": "Colega",
+      "promptPt": "Hoje o trânsito tá um perrengue!",
+      "promptEn": "Traffic is a real hassle today!",
+      "audioKey": "nao_entendi_04_prompt",
+      "targetPt": "O que quer dizer perrengue?",
+      "acceptedVariants": [
+        "O que é perrengue?",
+        "O que significa perrengue?",
+        "Como assim, perrengue?",
+        "Perrengue? O que é isso?",
+        "O que quer dizer isso?"
+      ],
+      "tapToBuildChunks": [
+        "O que",
+        "quer dizer",
+        "perrengue?"
+      ],
+      "distractorChunks": [
+        "onde fica",
+        "quanto custa"
+      ],
+      "hintEn": "Ask what \"perrengue\" (a hassle, a rough time) means.",
+      "difficulty": 2
+    },
+    {
+      "id": "nao_entendi_05",
+      "deckId": "nao_entendi",
+      "speaker": "Vendedora",
+      "promptPt": "Pode falar, o que você tá procurando?",
+      "promptEn": "Go ahead, what are you looking for?",
+      "audioKey": "nao_entendi_05_prompt",
+      "targetPt": "Como se diz isso em português?",
+      "acceptedVariants": [
+        "Como é que se diz isso em português?",
+        "Como se fala isso em português?",
+        "Como é que fala isso em português?",
+        "Como é o nome disso em português?"
+      ],
+      "tapToBuildChunks": [
+        "Como se diz",
+        "isso",
+        "em português?"
+      ],
+      "distractorChunks": [
+        "em inglês?",
+        "Onde fica"
+      ],
+      "hintEn": "Point at it and ask how to say this in Portuguese.",
+      "difficulty": 1,
+      "curveballNextId": "nao_entendi_06"
+    },
+    {
+      "id": "nao_entendi_06",
+      "deckId": "nao_entendi",
+      "speaker": "Vendedora",
+      "promptPt": "Isso aí é uma tomada. Entendeu?",
+      "promptEn": "That's a power outlet. Got it?",
+      "audioKey": "nao_entendi_06_curveball",
+      "targetPt": "Ah, agora entendi. Obrigado!",
+      "acceptedVariants": [
+        "Ah, entendi. Obrigado!",
+        "Agora entendi, obrigada!",
+        "Entendi, obrigado!",
+        "Entendi, valeu!",
+        "Entendi sim, obrigado!"
+      ],
+      "tapToBuildChunks": [
+        "Ah,",
+        "agora",
+        "entendi.",
+        "Obrigado!"
+      ],
+      "distractorChunks": [
+        "ainda não",
+        "esqueci"
+      ],
+      "hintEn": "Say now you get it, and thank them.",
+      "difficulty": 1,
+      "isCurveball": true
+    }
+  ]
+}

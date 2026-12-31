@@ -1,0 +1,175 @@
+{
+  "id": "cumprimentos",
+  "title": "Oi, Tudo Bem?",
+  "subtitle": "Cumprimentos e despedidas",
+  "context": "Você cruza com vizinhos, colegas e amigos ao longo do dia. Cumprimente, se apresente e se despeça como um brasileiro.",
+  "emoji": "👋",
+  "cards": [
+    {
+      "id": "cumprimentos_01",
+      "deckId": "cumprimentos",
+      "speaker": "Vizinha",
+      "promptPt": "Oi, bom dia! Tudo bem?",
+      "promptEn": "Hi, good morning! How are you?",
+      "audioKey": "cumprimentos_01_prompt",
+      "targetPt": "Tudo bem, e você?",
+      "acceptedVariants": [
+        "Tudo bem, e com você?",
+        "Tudo bom, e você?",
+        "Tudo ótimo, e você?",
+        "Bom dia! Tudo bem, e você?",
+        "Oi, bom dia! Tudo bem, e você?"
+      ],
+      "tapToBuildChunks": [
+        "Tudo bem,",
+        "e você?"
+      ],
+      "distractorChunks": [
+        "e aí?",
+        "até mais"
+      ],
+      "hintEn": "Say you're fine and ask back.",
+      "difficulty": 1
+    },
+    {
+      "id": "cumprimentos_02",
+      "deckId": "cumprimentos",
+      "speaker": "Colega",
+      "promptPt": "E aí, beleza? Como é que você tá?",
+      "promptEn": "Hey, what's up? How are you doing?",
+      "audioKey": "cumprimentos_02_prompt",
+      "targetPt": "Beleza! Tô bem, e você?",
+      "acceptedVariants": [
+        "Tô bem, e você?",
+        "Estou bem, e você?",
+        "Beleza, e você?",
+        "Tudo certo, e você?",
+        "Tranquilo, e você?",
+        "Beleza! Estou bem, e você?"
+      ],
+      "tapToBuildChunks": [
+        "Beleza!",
+        "Tô bem,",
+        "e você?"
+      ],
+      "distractorChunks": [
+        "tô indo",
+        "e ela?"
+      ],
+      "hintEn": "Casual version: say all good, and ask back.",
+      "difficulty": 1
+    },
+    {
+      "id": "cumprimentos_03",
+      "deckId": "cumprimentos",
+      "speaker": "Amiga",
+      "promptPt": "Esse aqui é o Pedro, meu amigo.",
+      "promptEn": "This is Pedro, my friend.",
+      "audioKey": "cumprimentos_03_prompt",
+      "targetPt": "Prazer em te conhecer",
+      "acceptedVariants": [
+        "Prazer!",
+        "Muito prazer!",
+        "Prazer, tudo bem?",
+        "Oi, prazer em te conhecer",
+        "Prazer em conhecer você",
+        "Oi, Pedro! Prazer em te conhecer"
+      ],
+      "tapToBuildChunks": [
+        "Prazer",
+        "em te",
+        "conhecer"
+      ],
+      "distractorChunks": [
+        "de nada",
+        "encontrar"
+      ],
+      "hintEn": "Say it's nice to meet him.",
+      "difficulty": 1,
+      "curveballNextId": "cumprimentos_04"
+    },
+    {
+      "id": "cumprimentos_04",
+      "deckId": "cumprimentos",
+      "speaker": "Pedro",
+      "promptPt": "O prazer é meu! Você é daqui mesmo?",
+      "promptEn": "The pleasure is mine! Are you from around here?",
+      "audioKey": "cumprimentos_04_curveball",
+      "targetPt": "Não sou daqui, tô aprendendo português",
+      "acceptedVariants": [
+        "Não, tô aprendendo português",
+        "Não sou daqui, estou aprendendo português",
+        "Não, eu sou de fora",
+        "Não sou daqui não",
+        "Eu moro aqui agora"
+      ],
+      "tapToBuildChunks": [
+        "Não sou",
+        "daqui,",
+        "tô aprendendo",
+        "português"
+      ],
+      "distractorChunks": [
+        "moro longe",
+        "sou carioca"
+      ],
+      "hintEn": "Say you're not from here and you're learning Portuguese.",
+      "difficulty": 2,
+      "isCurveball": true
+    },
+    {
+      "id": "cumprimentos_05",
+      "deckId": "cumprimentos",
+      "speaker": "Vizinha",
+      "promptPt": "Muito obrigada pela ajuda, viu?",
+      "promptEn": "Thanks a lot for the help, okay?",
+      "audioKey": "cumprimentos_05_prompt",
+      "targetPt": "De nada, imagina!",
+      "acceptedVariants": [
+        "Imagina!",
+        "De nada!",
+        "Por nada!",
+        "Que isso, de nada!",
+        "Não foi nada!",
+        "Imagina, de nada!"
+      ],
+      "tapToBuildChunks": [
+        "De nada,",
+        "imagina!"
+      ],
+      "distractorChunks": [
+        "com licença",
+        "desculpa"
+      ],
+      "hintEn": "Say you're welcome, it was nothing.",
+      "difficulty": 1
+    },
+    {
+      "id": "cumprimentos_06",
+      "deckId": "cumprimentos",
+      "speaker": "Colega",
+      "promptPt": "Bom, já vou indo. A gente se fala!",
+      "promptEn": "Well, I'm heading out. Talk soon!",
+      "audioKey": "cumprimentos_06_prompt",
+      "targetPt": "Tchau, até mais!",
+      "acceptedVariants": [
+        "Até mais!",
+        "Até amanhã!",
+        "Tchau, até amanhã!",
+        "Tchau, tchau!",
+        "Valeu, até mais!",
+        "Tchau, a gente se fala!"
+      ],
+      "tapToBuildChunks": [
+        "Tchau,",
+        "até mais!"
+      ],
+      "distractorChunks": [
+        "bom dia",
+        "prazer"
+      ],
+      "hintEn": "Say bye, see you later.",
+      "difficulty": 1
+    }
+  ]
+}

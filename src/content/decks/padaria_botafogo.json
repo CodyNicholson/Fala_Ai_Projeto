@@ -1,8 +1,8 @@
 {
   "id": "padaria_botafogo",
-  "title": "Padaria em Botafogo",
-  "subtitle": "Café da manhã carioca",
-  "context": "Você chegou numa padaria movimentada em Botafogo antes do trabalho. Peça seu café e lide com um imprevisto no balcão.",
+  "title": "Na Padaria",
+  "subtitle": "Café da manhã no balcão",
+  "context": "Você chegou numa padaria movimentada antes do trabalho. Peça seu café e lide com um imprevisto no balcão.",
   "emoji": "☕",
   "cards": [
     {
@@ -16,7 +16,10 @@
       "acceptedVariants": [
         "Queria um café com leite e dois pães de queijo, por favor",
         "Me vê um café com leite e dois pães de queijo, por favor",
-        "Um café com leite e dois pães de queijo"
+        "Um café com leite e dois pães de queijo",
+        "Um café com leite e 2 pães de queijo, por favor",
+        "Um café com leite, por favor",
+        "Me vê um café, por favor"
       ],
       "tapToBuildChunks": [
         "Um café",
@@ -31,7 +34,7 @@
         "a conta"
       ],
       "hintEn": "Order a coffee with milk and two cheese breads politely.",
-      "difficulty": 1,
+      "difficulty": 2,
       "curveballNextId": "padaria_02"
     },
     {
@@ -45,7 +48,9 @@
       "acceptedVariants": [
         "Pode ser um pão na chapa então",
         "Então me vê um pão na chapa",
-        "Tudo bem, quero um pão na chapa então"
+        "Tudo bem, quero um pão na chapa então",
+        "Tudo bem, eu espero",
+        "Eu espero, sem problema"
       ],
       "tapToBuildChunks": [
         "Tudo bem,",
@@ -61,6 +66,115 @@
       ],
       "hintEn": "Say it's fine and switch to a toasted buttered roll (pão na chapa).",
       "difficulty": 2,
+      "isCurveball": true
+    },
+    {
+      "id": "padaria_03",
+      "deckId": "padaria_botafogo",
+      "speaker": "Atendente",
+      "promptPt": "O café é com açúcar ou sem?",
+      "promptEn": "Coffee with sugar or without?",
+      "audioKey": "padaria_03_prompt",
+      "targetPt": "Sem açúcar, por favor",
+      "acceptedVariants": [
+        "Com açúcar, por favor",
+        "Sem açúcar",
+        "Com pouco açúcar, por favor",
+        "Pode ser sem açúcar"
+      ],
+      "tapToBuildChunks": [
+        "Sem",
+        "açúcar,",
+        "por favor"
+      ],
+      "distractorChunks": [
+        "Com",
+        "leite"
+      ],
+      "hintEn": "Ask for it without sugar.",
+      "difficulty": 1
+    },
+    {
+      "id": "padaria_04",
+      "deckId": "padaria_botafogo",
+      "speaker": "Atendente",
+      "promptPt": "Mais alguma coisa?",
+      "promptEn": "Anything else?",
+      "audioKey": "padaria_04_prompt",
+      "targetPt": "Só isso, obrigado",
+      "acceptedVariants": [
+        "Só isso mesmo, obrigado",
+        "Só isso, obrigada",
+        "É só isso, obrigado",
+        "Não, só isso, obrigado",
+        "Só isso, por favor",
+        "Só isso mesmo"
+      ],
+      "tapToBuildChunks": [
+        "Só isso,",
+        "obrigado"
+      ],
+      "distractorChunks": [
+        "mais um",
+        "ainda não"
+      ],
+      "hintEn": "Say that's all, thanks.",
+      "difficulty": 1
+    },
+    {
+      "id": "padaria_05",
+      "deckId": "padaria_botafogo",
+      "speaker": "Atendente",
+      "promptPt": "É pra viagem ou vai comer aqui?",
+      "promptEn": "To go, or will you eat here?",
+      "audioKey": "padaria_05_prompt",
+      "targetPt": "Vou comer aqui mesmo",
+      "acceptedVariants": [
+        "É pra viagem",
+        "Pra viagem, por favor",
+        "É pra comer aqui",
+        "Aqui mesmo, por favor",
+        "É pra viagem, por favor"
+      ],
+      "tapToBuildChunks": [
+        "Vou comer",
+        "aqui",
+        "mesmo"
+      ],
+      "distractorChunks": [
+        "em casa",
+        "pra viagem"
+      ],
+      "hintEn": "Say you'll eat right here.",
+      "difficulty": 1,
+      "curveballNextId": "padaria_06"
+    },
+    {
+      "id": "padaria_06",
+      "deckId": "padaria_botafogo",
+      "speaker": "Atendente",
+      "promptPt": "Então pode sentar que eu já levo. Paga no caixa depois, tá?",
+      "promptEn": "Then have a seat and I'll bring it over. Pay at the register after, okay?",
+      "audioKey": "padaria_06_curveball",
+      "targetPt": "Tá bom, obrigado!",
+      "acceptedVariants": [
+        "Tá bom!",
+        "Tá, obrigado",
+        "Beleza, obrigado",
+        "Tá certo, obrigado",
+        "Tá bom, obrigada",
+        "Tá bom, valeu"
+      ],
+      "tapToBuildChunks": [
+        "Tá bom,",
+        "obrigado!"
+      ],
+      "distractorChunks": [
+        "não quero",
+        "a conta"
+      ],
+      "hintEn": "Say okay, thanks.",
+      "difficulty": 1,
       "isCurveball": true
     }
   ]
