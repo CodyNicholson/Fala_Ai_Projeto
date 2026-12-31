@@ -1,0 +1,42 @@
+{
+  "expo": {
+    "name": "Fala Aí!",
+    "slug": "fala-ai-projeto",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.falaai.app",
+      "infoPlist": {
+        "NSMicrophoneUsageDescription": "Fala Aí! needs microphone access so you can practice speaking Brazilian Portuguese aloud.",
+        "NSSpeechRecognitionUsageDescription": "Fala Aí! uses speech recognition to score your Brazilian Portuguese pronunciation."
+      }
+    },
+    "android": {
+      "package": "com.falaai.app",
+      "permissions": [
+        "android.permission.RECORD_AUDIO"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-speech-recognition",
+        {
+          "microphonePermission": "Fala Aí! needs microphone access so you can practice speaking Brazilian Portuguese aloud.",
+          "speechRecognitionPermission": "Fala Aí! uses speech recognition to score your Brazilian Portuguese pronunciation.",
+          "androidSpeechServicePackages": [
+            "com.google.android.googlequicksearchbox"
+          ]
+        }
+      ],
+      "expo-sqlite"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "3644395f-3fdd-4344-b4b7-bd79ae719b52"
+      }
+    },
+    "owner": "rixus0"
+  }
+}

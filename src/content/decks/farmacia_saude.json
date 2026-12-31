@@ -1,0 +1,65 @@
+{
+  "id": "farmacia_saude",
+  "title": "Farmácia de Bairro",
+  "subtitle": "Sintomas e genérico",
+  "context": "Você passou numa farmácia perto de casa com dor de cabeça. Explique o que está sentindo e responda sobre alergias.",
+  "emoji": "💊",
+  "cards": [
+    {
+      "id": "farmacia_01",
+      "deckId": "farmacia_saude",
+      "speaker": "Farmacêutico",
+      "promptPt": "Oi, boa tarde! Em que posso te ajudar hoje?",
+      "promptEn": "Hi, good afternoon! How can I help you today?",
+      "audioKey": "farmacia_01_prompt",
+      "targetPt": "Estou com dor de cabeça e queria um analgésico",
+      "acceptedVariants": [
+        "Tô com dor de cabeça e queria um analgésico",
+        "Queria um remédio para dor de cabeça",
+        "Estou com dor de cabeça, você tem analgésico?"
+      ],
+      "tapToBuildChunks": [
+        "Estou com",
+        "dor de cabeça",
+        "e queria",
+        "um analgésico"
+      ],
+      "distractorChunks": [
+        "para dormir",
+        "com receita",
+        "de estômago"
+      ],
+      "hintEn": "Say you have a headache and would like a pain reliever.",
+      "difficulty": 1,
+      "curveballNextId": "farmacia_02"
+    },
+    {
+      "id": "farmacia_02",
+      "deckId": "farmacia_saude",
+      "speaker": "Farmacêutico",
+      "promptPt": "Você tem alguma alergia a medicamento ou prefere o genérico?",
+      "promptEn": "Do you have any medication allergies, or do you prefer the generic version?",
+      "audioKey": "farmacia_02_curveball",
+      "targetPt": "Não tenho alergia não, pode ser o genérico",
+      "acceptedVariants": [
+        "Não tenho nenhuma alergia, pode ser o genérico",
+        "Sem alergia, prefiro o genérico mesmo",
+        "Não tenho alergia, pode dar o genérico"
+      ],
+      "tapToBuildChunks": [
+        "Não tenho",
+        "alergia não,",
+        "pode ser",
+        "o genérico"
+      ],
+      "distractorChunks": [
+        "tenho muita",
+        "só de marca",
+        "duas caixas"
+      ],
+      "hintEn": "Say you have no allergies and the generic option is fine.",
+      "difficulty": 2,
+      "isCurveball": true
+    }
+  ]
+}

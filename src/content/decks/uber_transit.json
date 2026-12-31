@@ -1,0 +1,67 @@
+{
+  "id": "uber_transit",
+  "title": "Uber no Trânsito",
+  "subtitle": "Confirmação e desvio",
+  "context": "Você acabou de entrar no carro à noite no Rio. Confirme seu destino e responda quando o motorista sugerir cortar caminho.",
+  "emoji": "🚗",
+  "cards": [
+    {
+      "id": "uber_01",
+      "deckId": "uber_transit",
+      "speaker": "Motorista",
+      "promptPt": "Boa noite! Confirma seu nome e o destino pra mim?",
+      "promptEn": "Good evening! Can you confirm your name and destination for me?",
+      "audioKey": "uber_01_prompt",
+      "targetPt": "Isso, sou eu. Pode seguir pela Avenida Atlântica, por favor",
+      "acceptedVariants": [
+        "Sim, sou eu. Pode ir pela Avenida Atlântica, por favor",
+        "Isso mesmo, pode seguir pela Avenida Atlântica",
+        "Pode seguir pela Avenida Atlântica, por favor"
+      ],
+      "tapToBuildChunks": [
+        "Isso, sou eu.",
+        "Pode seguir",
+        "pela Avenida",
+        "Atlântica,",
+        "por favor"
+      ],
+      "distractorChunks": [
+        "na próxima",
+        "pode parar",
+        "vire à esquerda"
+      ],
+      "hintEn": "Confirm it's you and ask to head along Avenida Atlântica.",
+      "difficulty": 1,
+      "curveballNextId": "uber_02"
+    },
+    {
+      "id": "uber_02",
+      "deckId": "uber_transit",
+      "speaker": "Motorista",
+      "promptPt": "A Avenida Atlântica tá toda travada hoje. Tudo bem cortar por dentro?",
+      "promptEn": "Avenida Atlântica is completely jammed today. Is it okay to cut through the side streets?",
+      "audioKey": "uber_02_curveball",
+      "targetPt": "Tranquilo, pode pegar o caminho mais rápido mesmo",
+      "acceptedVariants": [
+        "Pode sim, pega o caminho mais rápido",
+        "Tudo bem, pode ir pelo caminho mais rápido",
+        "Sem problema, pode cortar por dentro mesmo"
+      ],
+      "tapToBuildChunks": [
+        "Tranquilo,",
+        "pode pegar",
+        "o caminho",
+        "mais rápido",
+        "mesmo"
+      ],
+      "distractorChunks": [
+        "prefiro esperar",
+        "pode cancelar",
+        "bem devagar"
+      ],
+      "hintEn": "Tell the driver it's chill and to take the fastest route.",
+      "difficulty": 2,
+      "isCurveball": true
+    }
+  ]
+}

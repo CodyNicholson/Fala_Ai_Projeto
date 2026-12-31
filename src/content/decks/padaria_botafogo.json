@@ -1,0 +1,67 @@
+{
+  "id": "padaria_botafogo",
+  "title": "Padaria em Botafogo",
+  "subtitle": "Café da manhã carioca",
+  "context": "Você chegou numa padaria movimentada em Botafogo antes do trabalho. Peça seu café e lide com um imprevisto no balcão.",
+  "emoji": "☕",
+  "cards": [
+    {
+      "id": "padaria_01",
+      "deckId": "padaria_botafogo",
+      "speaker": "Atendente",
+      "promptPt": "Bom dia! O que você vai querer hoje?",
+      "promptEn": "Good morning! What would you like today?",
+      "audioKey": "padaria_01_prompt",
+      "targetPt": "Um café com leite e dois pães de queijo, por favor",
+      "acceptedVariants": [
+        "Queria um café com leite e dois pães de queijo, por favor",
+        "Me vê um café com leite e dois pães de queijo, por favor",
+        "Um café com leite e dois pães de queijo"
+      ],
+      "tapToBuildChunks": [
+        "Um café",
+        "com leite",
+        "e dois",
+        "pães de queijo,",
+        "por favor"
+      ],
+      "distractorChunks": [
+        "sem açúcar",
+        "uma água",
+        "a conta"
+      ],
+      "hintEn": "Order a coffee with milk and two cheese breads politely.",
+      "difficulty": 1,
+      "curveballNextId": "padaria_02"
+    },
+    {
+      "id": "padaria_02",
+      "deckId": "padaria_botafogo",
+      "speaker": "Atendente",
+      "promptPt": "O pão de queijo acabou agora, sai em dez minutos. Quer esperar ou levar outra coisa?",
+      "promptEn": "We just ran out of cheese bread; the next batch is ready in ten minutes. Want to wait or grab something else?",
+      "audioKey": "padaria_02_curveball",
+      "targetPt": "Tudo bem, eu levo um pão na chapa então",
+      "acceptedVariants": [
+        "Pode ser um pão na chapa então",
+        "Então me vê um pão na chapa",
+        "Tudo bem, quero um pão na chapa então"
+      ],
+      "tapToBuildChunks": [
+        "Tudo bem,",
+        "eu levo",
+        "um pão",
+        "na chapa",
+        "então"
+      ],
+      "distractorChunks": [
+        "vou esperar",
+        "sem manteiga",
+        "amanhã"
+      ],
+      "hintEn": "Say it's fine and switch to a toasted buttered roll (pão na chapa).",
+      "difficulty": 2,
+      "isCurveball": true
+    }
+  ]
+}
