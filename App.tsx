@@ -22,6 +22,7 @@ import { DialogueCardScreen } from './src/screens/DialogueCardScreen';
 import { HomeHubScreen } from './src/screens/HomeHubScreen';
 import { ExpoSpeechRecognizerService } from './src/speech/ExpoSpeechRecognizerService';
 import type { PhraseScoreResult } from './src/speech/ptBrScoring';
+import { colors } from './src/theme/colors';
 import { SrsRepository } from './src/srs/SrsRepository';
 import type { SrsCardState } from './src/srs/sm2Scheduler';
 
@@ -223,48 +224,60 @@ export default function App() {
   const dailyCard = dailyStatus ? getCardById(dailyStatus.dailyCardId) : undefined;
 
   return (
-    <SafeAreaView style={styles.safeArea}>
-      <StatusBar barStyle="dark-content" backgroundColor="#F6F7F2" />
-      {initError ? (
-        <View style={styles.errorContainer}>
-          <Text style={styles.errorTitle}>Erro ao abrir Fala Aí!</Text>
-          <Text style={styles.errorBody}>{initError}</Text>
-        </View>
-      ) : session && currentCard ? (
-        <DialogueCardScreen
-          sessionTitle={session.title}
-          card={currentCard}
-          stepIndex={session.index}
-          totalSteps={session.queue.length}
-          curveballCard={activeCurveball}
-          audioPlayer={audioPlayer}
-          speechRecognizer={speechRecognizer}
-          onScored={handleCardScored}
-          onTriggerCurveball={handleTriggerCurveball}
-          onNext={handleNext}
-          onExit={handleExit}
-        />
-      ) : (
-        <HomeHubScreen
-          decks={decks}
-          dailyStatus={dailyStatus}
-          dailyCard={dailyCard}
-          dueCount={dueCount}
-          srsStatesById={srsStatesById}
-          isLoading={isLoading}
-          onStartDeck={handleStartDeck}
-          onStartDailyChallenge={handleStartDailyChallenge}
-          onStartDueReview={() => void handleStartDueReview()}
-        />
-      )}
-    </SafeAreaView>
+    <View style={styles.root}>
+      <StatusBar barStyle="light-content" backgroundColor={colors.green} />
+      {/* Colors the status bar area; the second SafeAreaView handles the bottom inset. */}
+      <SafeAreaView style={styles.statusBarArea} />
+      <SafeAreaView style={styles.body}>
+        {initError ? (
+          <View style={styles.errorContainer}>
+            <Text style={styles.errorTitle}>Erro ao abrir Fala Aí!</Text>
+            <Text style={styles.errorBody}>{initError}</Text>
+          </View>
+        ) : session && currentCard ? (
+          <DialogueCardScreen
+            sessionTitle={session.title}
+            card={currentCard}
+            stepIndex={session.index}
+            totalSteps={session.queue.length}
+            curveballCard={activeCurveball}
+            audioPlayer={audioPlayer}
+            speechRecognizer={speechRecognizer}
+            onScored={handleCardScored}
+            onTriggerCurveball={handleTriggerCurveball}
+            onNext={handleNext}
+            onExit={handleExit}
+          />
+        ) : (
+          <HomeHubScreen
+            decks={decks}
+            dailyStatus={dailyStatus}
+            dailyCard={dailyCard}
+            dueCount={dueCount}
+            srsStatesById={srsStatesById}
+            isLoading={isLoading}
+            onStartDeck={handleStartDeck}
+            onStartDailyChallenge={handleStartDailyChallenge}
+            onStartDueReview={() => void handleStartDueReview()}
+          />
+        )}
+      </SafeAreaView>
+    </View>
   );
 }
 
 const styles = StyleSheet.create({
-  safeArea: {
+  root: {
     flex: 1,
-    backgroundColor: '#F6F7F2',
+    backgroundColor: colors.page,
+  },
+  body: {
+    flex: 1,
+    backgroundColor: colors.page,
+  },
+  statusBarArea: {
+    flex: 0,
+    backgroundColor: colors.green,
     paddingTop: Platform.OS === 'android' ? StatusBar.currentHeight ?? 0 : 0,
   },
   errorContainer: {
@@ -276,12 +289,12 @@ const styles = StyleSheet.create({
   errorTitle: {
     fontSize: 20,
     fontWeight: '800',
-    color: '#991B1B',
+    color: colors.error,
     marginBottom: 8,
   },
   errorBody: {
     fontSize: 14,
-    color: '#4B5563',
+    color: colors.textMuted,
     textAlign: 'center',
   },
 });
