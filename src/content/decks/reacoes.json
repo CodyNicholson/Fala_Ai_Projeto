@@ -1,0 +1,230 @@
+{
+  "id": "reacoes",
+  "title": "Respostas Rápidas",
+  "subtitle": "Não sei, eu também, o que foi?",
+  "context": "Seus amigos contam novidades, pedem desculpa e fazem perguntas. Reaja na hora com as frases mais usadas do dia a dia.",
+  "emoji": "😮",
+  "cards": [
+    {
+      "id": "reacoes_01",
+      "deckId": "reacoes",
+      "speaker": "Colega",
+      "promptPt": "Será que vai chover hoje?",
+      "promptEn": "Do you think it'll rain today?",
+      "audioKey": "reacoes_01_prompt",
+      "targetPt": "Não sei, acho que sim",
+      "acceptedVariants": [
+        "Acho que sim",
+        "Acho que não",
+        "Não sei, acho que não",
+        "Não sei",
+        "Eu não sei",
+        "Sei lá, acho que sim"
+      ],
+      "tapToBuildChunks": [
+        "Não sei,",
+        "acho",
+        "que sim"
+      ],
+      "distractorChunks": [
+        "amanhã",
+        "e você?"
+      ],
+      "hintEn": "Say you don't know, but you think so.",
+      "difficulty": 1,
+      "curveballNextId": "reacoes_02"
+    },
+    {
+      "id": "reacoes_02",
+      "deckId": "reacoes",
+      "speaker": "Colega",
+      "promptPt": "Então é melhor levar guarda-chuva, né?",
+      "promptEn": "Then it's better to bring an umbrella, right?",
+      "audioKey": "reacoes_02_curveball",
+      "targetPt": "Com certeza!",
+      "acceptedVariants": [
+        "Isso mesmo!",
+        "É verdade!",
+        "Claro que sim!",
+        "É melhor, sim!",
+        "Com certeza, é melhor!"
+      ],
+      "tapToBuildChunks": [
+        "Com",
+        "certeza!"
+      ],
+      "distractorChunks": [
+        "Sem",
+        "calma"
+      ],
+      "hintEn": "Say definitely.",
+      "difficulty": 1,
+      "isCurveball": true
+    },
+    {
+      "id": "reacoes_03",
+      "deckId": "reacoes",
+      "speaker": "Amigo",
+      "promptPt": "Você não vai acreditar!",
+      "promptEn": "You're not going to believe it!",
+      "audioKey": "reacoes_03_prompt",
+      "targetPt": "O que aconteceu?",
+      "acceptedVariants": [
+        "O que foi?",
+        "O que houve?",
+        "O que foi que aconteceu?",
+        "Me conta! O que aconteceu?",
+        "Nossa, o que aconteceu?"
+      ],
+      "tapToBuildChunks": [
+        "O que",
+        "aconteceu?"
+      ],
+      "distractorChunks": [
+        "Onde fica",
+        "é isso?"
+      ],
+      "hintEn": "Ask what happened.",
+      "difficulty": 1,
+      "curveballNextId": "reacoes_04"
+    },
+    {
+      "id": "reacoes_04",
+      "deckId": "reacoes",
+      "speaker": "Amigo",
+      "promptPt": "Perdi meu celular no ônibus!",
+      "promptEn": "I lost my phone on the bus!",
+      "audioKey": "reacoes_04_curveball",
+      "targetPt": "Nossa, sinto muito!",
+      "acceptedVariants": [
+        "Sinto muito!",
+        "Não acredito!",
+        "Que pena!",
+        "Nossa, que chato!",
+        "Meu Deus, sinto muito!"
+      ],
+      "tapToBuildChunks": [
+        "Nossa,",
+        "sinto",
+        "muito!"
+      ],
+      "distractorChunks": [
+        "que bom",
+        "parabéns"
+      ],
+      "hintEn": "Say wow, you're so sorry.",
+      "difficulty": 1,
+      "isCurveball": true
+    },
+    {
+      "id": "reacoes_05",
+      "deckId": "reacoes",
+      "speaker": "Amiga",
+      "promptPt": "Ai, desculpa! Quebrei seu copo.",
+      "promptEn": "Oh, sorry! I broke your glass.",
+      "audioKey": "reacoes_05_prompt",
+      "targetPt": "Não se preocupe, tá tudo bem",
+      "acceptedVariants": [
+        "Não se preocupe!",
+        "Não se preocupa, tá tudo bem",
+        "Não tem problema",
+        "Sem problema, tá tudo bem",
+        "Tudo bem, não foi nada",
+        "Relaxa, tá tudo bem",
+        "Não se preocupe, está tudo bem"
+      ],
+      "tapToBuildChunks": [
+        "Não se",
+        "preocupe,",
+        "tá",
+        "tudo bem"
+      ],
+      "distractorChunks": [
+        "tô com fome",
+        "quanto é"
+      ],
+      "hintEn": "Tell her not to worry, it's all fine.",
+      "difficulty": 1
+    },
+    {
+      "id": "reacoes_06",
+      "deckId": "reacoes",
+      "speaker": "Amiga",
+      "promptPt": "Eu adoro pão de queijo!",
+      "promptEn": "I love cheese bread!",
+      "audioKey": "reacoes_06_prompt",
+      "targetPt": "Eu também!",
+      "acceptedVariants": [
+        "Eu também adoro!",
+        "Eu também gosto!",
+        "Eu também gosto muito!",
+        "Nossa, eu também!"
+      ],
+      "tapToBuildChunks": [
+        "Eu",
+        "também!"
+      ],
+      "distractorChunks": [
+        "não",
+        "ainda"
+      ],
+      "hintEn": "Say me too.",
+      "difficulty": 1
+    },
+    {
+      "id": "reacoes_07",
+      "deckId": "reacoes",
+      "speaker": "Amiga",
+      "promptPt": "Olha o que eu trouxe pra você!",
+      "promptEn": "Look what I brought you!",
+      "audioKey": "reacoes_07_prompt",
+      "targetPt": "O que é isso?",
+      "acceptedVariants": [
+        "Obrigado! O que é isso?",
+        "Nossa, o que é isso?",
+        "É mesmo? O que é?",
+        "Que bom, muito obrigado!",
+        "Pra mim? Muito obrigado!"
+      ],
+      "tapToBuildChunks": [
+        "O que",
+        "é",
+        "isso?"
+      ],
+      "distractorChunks": [
+        "quem",
+        "aquela"
+      ],
+      "hintEn": "Ask what this is. It works for anything you don't recognize.",
+      "difficulty": 1
+    },
+    {
+      "id": "reacoes_08",
+      "deckId": "reacoes",
+      "speaker": "Amiga",
+      "promptPt": "Já vai? Fica mais um pouco!",
+      "promptEn": "Leaving already? Stay a little longer!",
+      "audioKey": "reacoes_08_prompt",
+      "targetPt": "Não posso, tenho que ir",
+      "acceptedVariants": [
+        "Tenho que ir",
+        "Eu tenho que ir",
+        "Preciso ir",
+        "Desculpa, tenho que ir",
+        "Não posso, preciso ir",
+        "Tá bom, só mais um pouco"
+      ],
+      "tapToBuildChunks": [
+        "Não posso,",
+        "tenho",
+        "que ir"
+      ],
+      "distractorChunks": [
+        "quero ficar",
+        "que pagar"
+      ],
+      "hintEn": "Say you can't, you have to go.",
+      "difficulty": 1
+    }
+  ]
+}

@@ -214,7 +214,7 @@ export function HomeHubScreen({
                   </Text>
                   {curveballCount > 0 ? (
                     <View style={styles.curveballBadge}>
-                      <Text style={styles.curveballBadgeText}>⚡ {curveballCount} curva</Text>
+                      <Text style={styles.curveballBadgeText}>⚡ {curveballCount} {curveballCount === 1 ? 'curva' : 'curvas'}</Text>
                     </View>
                   ) : null}
                 </View>

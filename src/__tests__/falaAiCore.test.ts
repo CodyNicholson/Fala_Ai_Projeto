@@ -4,6 +4,7 @@ import {
   AUDIO_ASSET_KEY_SET,
   getAllCards,
   getAllDecks,
+  getCardById,
   getCurveballCard,
   getMissingAudioKeys,
   validateAllRegisteredDecks,
@@ -160,23 +161,25 @@ describe('sm2Scheduler', () => {
 });
 
 describe('scenarioValidator & DeckRegistry', () => {
-  it('validates all 3 registered decks with all 6 audio keys', () => {
+  it('validates every registered deck and audio key', () => {
     const decks = getAllDecks();
-    expect(decks).toHaveLength(3);
-    expect(getAllCards()).toHaveLength(6);
-    expect(AUDIO_ASSET_KEYS).toHaveLength(6);
+    expect(decks).toHaveLength(12);
+    expect(getAllCards()).toHaveLength(75);
+    expect(AUDIO_ASSET_KEYS).toHaveLength(75);
 
     const results = validateAllRegisteredDecks(AUDIO_ASSET_KEY_SET);
     for (const [deckId, result] of Object.entries(results)) {
       expect(result.valid, `Deck ${deckId} errors: ${result.errors.join('; ')}`).toBe(true);
     }
 
-    const firstPadaria = decks[0].cards[0];
-    expect(getCurveballCard(firstPadaria)?.id).toBe('padaria_02');
+    const firstPadaria = getCardById('padaria_01');
+    expect(firstPadaria && getCurveballCard(firstPadaria)?.id).toBe('padaria_02');
 
     const fullAssetMap = Object.fromEntries(AUDIO_ASSET_KEYS.map((key) => [key, 1]));
     expect(getMissingAudioKeys(fullAssetMap)).toEqual([]);
-    expect(getMissingAudioKeys({ padaria_01_prompt: 1 })).toHaveLength(5);
+    expect(getMissingAudioKeys({ padaria_01_prompt: 1 })).toHaveLength(
+      AUDIO_ASSET_KEYS.length - 1
+    );
   });
 
   it('rejects duplicate ids, broken curveballNextId, self-loops, cycles, missing audio, and mismatched chunks', () => {

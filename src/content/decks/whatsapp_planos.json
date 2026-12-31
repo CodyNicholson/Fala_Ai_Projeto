@@ -1,0 +1,172 @@
+{
+  "id": "whatsapp_planos",
+  "title": "Planos no WhatsApp",
+  "subtitle": "Marcar, confirmar e avisar que chegou",
+  "context": "Uma amiga manda áudios para combinar de se ver. Responda, confirme o horário e avise quando estiver chegando.",
+  "emoji": "💬",
+  "cards": [
+    {
+      "id": "whatsapp_01",
+      "deckId": "whatsapp_planos",
+      "speaker": "Amiga",
+      "promptPt": "Oi! Quanto tempo! Vamos marcar alguma coisa?",
+      "promptEn": "Hi! It's been a while! Shall we plan something?",
+      "audioKey": "whatsapp_01_prompt",
+      "targetPt": "Vamos sim! Que dia você pode?",
+      "acceptedVariants": [
+        "Vamos! Que dia você pode?",
+        "Bora! Que dia você pode?",
+        "Vamos sim, quando você pode?",
+        "Vamos marcar sim!",
+        "Vamos! Quando?"
+      ],
+      "tapToBuildChunks": [
+        "Vamos sim!",
+        "Que dia",
+        "você pode?"
+      ],
+      "distractorChunks": [
+        "Que horas são?",
+        "não posso"
+      ],
+      "hintEn": "Say let's do it, and ask which day works.",
+      "difficulty": 1
+    },
+    {
+      "id": "whatsapp_02",
+      "deckId": "whatsapp_planos",
+      "speaker": "Amiga",
+      "promptPt": "Que tal sábado à noite, lá em casa?",
+      "promptEn": "How about Saturday night, at my place?",
+      "audioKey": "whatsapp_02_prompt",
+      "targetPt": "Pode ser! Que horas?",
+      "acceptedVariants": [
+        "Pode ser, que horas?",
+        "Beleza! Que horas?",
+        "Fechado! Que horas?",
+        "Combinado! Que horas?",
+        "Sábado eu posso. Que horas?",
+        "Sábado eu não posso"
+      ],
+      "tapToBuildChunks": [
+        "Pode ser!",
+        "Que horas?"
+      ],
+      "distractorChunks": [
+        "Que dia?",
+        "Quanto é?"
+      ],
+      "hintEn": "Say that works, and ask what time.",
+      "difficulty": 1
+    },
+    {
+      "id": "whatsapp_03",
+      "deckId": "whatsapp_planos",
+      "speaker": "Amiga",
+      "promptPt": "Umas oito horas. Você vem, né?",
+      "promptEn": "Around eight. You're coming, right?",
+      "audioKey": "whatsapp_03_prompt",
+      "targetPt": "Vou sim, pode deixar!",
+      "acceptedVariants": [
+        "Vou sim!",
+        "Vou sim, com certeza!",
+        "Claro, vou sim!",
+        "Com certeza, eu vou!",
+        "Pode deixar, eu vou"
+      ],
+      "tapToBuildChunks": [
+        "Vou sim,",
+        "pode deixar!"
+      ],
+      "distractorChunks": [
+        "não sei",
+        "talvez"
+      ],
+      "hintEn": "Say yes, count on it.",
+      "difficulty": 1,
+      "curveballNextId": "whatsapp_04"
+    },
+    {
+      "id": "whatsapp_04",
+      "deckId": "whatsapp_planos",
+      "speaker": "Amiga",
+      "promptPt": "Já tá todo mundo aqui! Cadê você?",
+      "promptEn": "Everyone's here already! Where are you?",
+      "audioKey": "whatsapp_04_curveball",
+      "targetPt": "Tô chegando, cinco minutos!",
+      "acceptedVariants": [
+        "Tô chegando!",
+        "Tô chegando, 5 minutos!",
+        "Já tô chegando!",
+        "Estou chegando!",
+        "Tô a caminho!",
+        "Desculpa o atraso, tô chegando!"
+      ],
+      "tapToBuildChunks": [
+        "Tô",
+        "chegando,",
+        "cinco minutos!"
+      ],
+      "distractorChunks": [
+        "saindo",
+        "dez horas"
+      ],
+      "hintEn": "Say you're almost there, five minutes.",
+      "difficulty": 1,
+      "isCurveball": true
+    },
+    {
+      "id": "whatsapp_05",
+      "deckId": "whatsapp_planos",
+      "speaker": "Amiga",
+      "promptPt": "Relaxa! Quer que eu mande a localização?",
+      "promptEn": "No worries! Want me to send the location?",
+      "audioKey": "whatsapp_05_prompt",
+      "targetPt": "Quero sim, manda aí",
+      "acceptedVariants": [
+        "Manda, por favor",
+        "Pode mandar, por favor",
+        "Me manda, por favor",
+        "Quero sim, por favor",
+        "Quero sim, obrigado"
+      ],
+      "tapToBuildChunks": [
+        "Quero sim,",
+        "manda aí"
+      ],
+      "distractorChunks": [
+        "espera aí",
+        "não sei"
+      ],
+      "hintEn": "Say yes, send it over.",
+      "difficulty": 1
+    },
+    {
+      "id": "whatsapp_06",
+      "deckId": "whatsapp_planos",
+      "speaker": "Amiga",
+      "promptPt": "Adorei te ver! Chegou bem em casa?",
+      "promptEn": "Loved seeing you! Did you get home okay?",
+      "audioKey": "whatsapp_06_prompt",
+      "targetPt": "Cheguei bem, obrigado por tudo!",
+      "acceptedVariants": [
+        "Cheguei sim, obrigado!",
+        "Cheguei bem, obrigado!",
+        "Cheguei bem, obrigada por tudo!",
+        "Já cheguei, obrigado por tudo!",
+        "Cheguei sim, foi ótimo!"
+      ],
+      "tapToBuildChunks": [
+        "Cheguei bem,",
+        "obrigado",
+        "por tudo!"
+      ],
+      "distractorChunks": [
+        "tô saindo",
+        "desculpa"
+      ],
+      "hintEn": "Say you got home fine, and thanks for everything.",
+      "difficulty": 1
+    }
+  ]
+}

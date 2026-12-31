@@ -1,0 +1,174 @@
+{
+  "id": "rua_onibus",
+  "title": "Na Rua e no Ônibus",
+  "subtitle": "Pedir informação e chegar lá",
+  "context": "Você está sem bateria e precisa se achar na cidade. Pergunte o caminho e pegue o ônibus certo.",
+  "emoji": "🚌",
+  "cards": [
+    {
+      "id": "rua_01",
+      "deckId": "rua_onibus",
+      "speaker": "Moça na rua",
+      "promptPt": "Oi, você tá precisando de ajuda?",
+      "promptEn": "Hi, do you need help?",
+      "audioKey": "rua_01_prompt",
+      "targetPt": "Com licença, onde fica o metrô?",
+      "acceptedVariants": [
+        "Onde fica o metrô?",
+        "Sim, onde fica o metrô?",
+        "Por favor, onde fica o metrô?",
+        "Onde é o metrô?",
+        "Como eu chego no metrô?",
+        "Tô sim, onde fica o metrô?"
+      ],
+      "tapToBuildChunks": [
+        "Com licença,",
+        "onde fica",
+        "o metrô?"
+      ],
+      "distractorChunks": [
+        "o banheiro?",
+        "quanto custa"
+      ],
+      "hintEn": "Ask politely where the metro is.",
+      "difficulty": 1,
+      "curveballNextId": "rua_02"
+    },
+    {
+      "id": "rua_02",
+      "deckId": "rua_onibus",
+      "speaker": "Moça na rua",
+      "promptPt": "Segue reto, vira à direita e depois à esquerda.",
+      "promptEn": "Go straight, turn right and then left.",
+      "audioKey": "rua_02_curveball",
+      "targetPt": "É longe daqui?",
+      "acceptedVariants": [
+        "É perto daqui?",
+        "Fica longe daqui?",
+        "Dá pra ir a pé?",
+        "É muito longe?",
+        "É longe?"
+      ],
+      "tapToBuildChunks": [
+        "É longe",
+        "daqui?"
+      ],
+      "distractorChunks": [
+        "agora?",
+        "É caro"
+      ],
+      "hintEn": "Ask if it's far from here.",
+      "difficulty": 1,
+      "isCurveball": true
+    },
+    {
+      "id": "rua_03",
+      "deckId": "rua_onibus",
+      "speaker": "Moça na rua",
+      "promptPt": "É pertinho, dá pra ir a pé.",
+      "promptEn": "It's really close, you can walk.",
+      "audioKey": "rua_03_prompt",
+      "targetPt": "Que bom, muito obrigado!",
+      "acceptedVariants": [
+        "Muito obrigado!",
+        "Que bom, obrigado!",
+        "Ah, que bom, muito obrigado!",
+        "Que bom, muito obrigada!",
+        "Valeu, muito obrigado!"
+      ],
+      "tapToBuildChunks": [
+        "Que bom,",
+        "muito",
+        "obrigado!"
+      ],
+      "distractorChunks": [
+        "que pena",
+        "pouco"
+      ],
+      "hintEn": "Say great, thank you very much.",
+      "difficulty": 1
+    },
+    {
+      "id": "rua_04",
+      "deckId": "rua_onibus",
+      "speaker": "Motorista",
+      "promptPt": "Bom dia! Vai subir?",
+      "promptEn": "Good morning! Are you getting on?",
+      "audioKey": "rua_04_prompt",
+      "targetPt": "Esse ônibus vai pro centro?",
+      "acceptedVariants": [
+        "Vai pro centro?",
+        "Esse ônibus passa no centro?",
+        "Passa no centro?",
+        "Esse ônibus vai para o centro?",
+        "Bom dia! Esse ônibus vai pro centro?"
+      ],
+      "tapToBuildChunks": [
+        "Esse ônibus",
+        "vai",
+        "pro centro?"
+      ],
+      "distractorChunks": [
+        "pra casa",
+        "Esse carro"
+      ],
+      "hintEn": "Ask if this bus goes downtown.",
+      "difficulty": 1,
+      "curveballNextId": "rua_05"
+    },
+    {
+      "id": "rua_05",
+      "deckId": "rua_onibus",
+      "speaker": "Motorista",
+      "promptPt": "Vai sim, mas demora um pouco. Pode sentar.",
+      "promptEn": "It does, but it takes a while. Have a seat.",
+      "audioKey": "rua_05_curveball",
+      "targetPt": "Você me avisa quando chegar?",
+      "acceptedVariants": [
+        "Pode me avisar quando chegar?",
+        "Me avisa quando chegar, por favor",
+        "Você pode me avisar quando chegar?",
+        "Pode me avisar, por favor?"
+      ],
+      "tapToBuildChunks": [
+        "Você",
+        "me avisa",
+        "quando",
+        "chegar?"
+      ],
+      "distractorChunks": [
+        "quanto custa",
+        "sair"
+      ],
+      "hintEn": "Ask the driver to tell you when you get there.",
+      "difficulty": 2,
+      "isCurveball": true
+    },
+    {
+      "id": "rua_06",
+      "deckId": "rua_onibus",
+      "speaker": "Passageira",
+      "promptPt": "Você vai descer na próxima?",
+      "promptEn": "Are you getting off at the next stop?",
+      "audioKey": "rua_06_prompt",
+      "targetPt": "Vou sim, com licença",
+      "acceptedVariants": [
+        "Vou descer, com licença",
+        "Com licença, vou descer",
+        "Vou sim",
+        "Não, pode passar",
+        "Vou descer sim, com licença"
+      ],
+      "tapToBuildChunks": [
+        "Vou sim,",
+        "com licença"
+      ],
+      "distractorChunks": [
+        "fica aí",
+        "até mais"
+      ],
+      "hintEn": "Say yes, excuse me. \"Com licença\" gets you past people.",
+      "difficulty": 1
+    }
+  ]
+}

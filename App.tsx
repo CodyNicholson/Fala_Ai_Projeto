@@ -1,10 +1,9 @@
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { Platform, SafeAreaView, StatusBar, StyleSheet, Text, View } from 'react-native';
-import type { AVPlaybackSource } from 'expo-av';
 import * as SQLite from 'expo-sqlite';
 import { AudioPlayerService } from './src/audio/AudioPlayerService';
+import { AUDIO_ASSET_MAP } from './src/audio/audioAssetMap';
 import {
-  type AudioAssetKey,
   getAllCards,
   getAllDecks,
   getCardById,
@@ -25,15 +24,6 @@ import type { PhraseScoreResult } from './src/speech/ptBrScoring';
 import { colors } from './src/theme/colors';
 import { SrsRepository } from './src/srs/SrsRepository';
 import type { SrsCardState } from './src/srs/sm2Scheduler';
-
-const AUDIO_ASSET_MAP: Record<AudioAssetKey, AVPlaybackSource> = {
-  padaria_01_prompt: require('./assets/audio/padaria_01_prompt.mp3'),
-  padaria_02_curveball: require('./assets/audio/padaria_02_curveball.mp3'),
-  uber_01_prompt: require('./assets/audio/uber_01_prompt.mp3'),
-  uber_02_curveball: require('./assets/audio/uber_02_curveball.mp3'),
-  farmacia_01_prompt: require('./assets/audio/farmacia_01_prompt.mp3'),
-  farmacia_02_curveball: require('./assets/audio/farmacia_02_curveball.mp3'),
-};
 
 type SessionKind = 'deck' | 'daily' | 'srs_review';
 

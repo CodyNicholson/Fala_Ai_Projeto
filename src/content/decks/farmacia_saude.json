@@ -1,8 +1,8 @@
 {
   "id": "farmacia_saude",
-  "title": "Farmácia de Bairro",
-  "subtitle": "Sintomas e genérico",
-  "context": "Você passou numa farmácia perto de casa com dor de cabeça. Explique o que está sentindo e responda sobre alergias.",
+  "title": "Na Farmácia",
+  "subtitle": "Dizer o que está sentindo",
+  "context": "Você passou numa farmácia perto de casa com dor de cabeça. Explique o que está sentindo e entenda como tomar o remédio.",
   "emoji": "💊",
   "cards": [
     {
@@ -12,24 +12,25 @@
       "promptPt": "Oi, boa tarde! Em que posso te ajudar hoje?",
       "promptEn": "Hi, good afternoon! How can I help you today?",
       "audioKey": "farmacia_01_prompt",
-      "targetPt": "Estou com dor de cabeça e queria um analgésico",
+      "targetPt": "Tô com dor de cabeça",
       "acceptedVariants": [
-        "Tô com dor de cabeça e queria um analgésico",
+        "Estou com dor de cabeça",
+        "Boa tarde! Tô com dor de cabeça",
+        "Queria um remédio pra dor de cabeça",
+        "Tem remédio pra dor de cabeça?",
         "Queria um remédio para dor de cabeça",
-        "Estou com dor de cabeça, você tem analgésico?"
+        "Estou com dor de cabeça e queria um analgésico"
       ],
       "tapToBuildChunks": [
-        "Estou com",
-        "dor de cabeça",
-        "e queria",
-        "um analgésico"
+        "Tô com",
+        "dor",
+        "de cabeça"
       ],
       "distractorChunks": [
-        "para dormir",
-        "com receita",
-        "de estômago"
+        "de estômago",
+        "sono"
       ],
-      "hintEn": "Say you have a headache and would like a pain reliever.",
+      "hintEn": "Say you have a headache. \"Tô com\" works for any symptom.",
       "difficulty": 1,
       "curveballNextId": "farmacia_02"
     },
@@ -44,7 +45,9 @@
       "acceptedVariants": [
         "Não tenho nenhuma alergia, pode ser o genérico",
         "Sem alergia, prefiro o genérico mesmo",
-        "Não tenho alergia, pode dar o genérico"
+        "Não tenho alergia, pode dar o genérico",
+        "Não tenho alergia, pode ser o genérico",
+        "Pode ser o genérico"
       ],
       "tapToBuildChunks": [
         "Não tenho",
@@ -59,6 +62,116 @@
       ],
       "hintEn": "Say you have no allergies and the generic option is fine.",
       "difficulty": 2,
+      "isCurveball": true
+    },
+    {
+      "id": "farmacia_03",
+      "deckId": "farmacia_saude",
+      "speaker": "Farmacêutica",
+      "promptPt": "Tá sentindo mais alguma coisa? Febre?",
+      "promptEn": "Are you feeling anything else? Fever?",
+      "audioKey": "farmacia_03_prompt",
+      "targetPt": "Tô com febre desde ontem",
+      "acceptedVariants": [
+        "Estou com febre desde ontem",
+        "Tô com um pouco de febre",
+        "Não, só dor de cabeça",
+        "Só dor de cabeça mesmo",
+        "Não tô com febre"
+      ],
+      "tapToBuildChunks": [
+        "Tô com",
+        "febre",
+        "desde ontem"
+      ],
+      "distractorChunks": [
+        "até amanhã",
+        "fome"
+      ],
+      "hintEn": "Say you've had a fever since yesterday.",
+      "difficulty": 2
+    },
+    {
+      "id": "farmacia_04",
+      "deckId": "farmacia_saude",
+      "speaker": "Farmacêutica",
+      "promptPt": "Tenho esses dois aqui.",
+      "promptEn": "I have these two here.",
+      "audioKey": "farmacia_04_prompt",
+      "targetPt": "Qual é o mais barato?",
+      "acceptedVariants": [
+        "Qual o mais barato?",
+        "Qual é mais barato?",
+        "Qual desses é o mais barato?",
+        "O mais barato, por favor",
+        "Qual é o melhor?"
+      ],
+      "tapToBuildChunks": [
+        "Qual é",
+        "o mais",
+        "barato?"
+      ],
+      "distractorChunks": [
+        "caro?",
+        "Onde é"
+      ],
+      "hintEn": "Ask which one is cheapest.",
+      "difficulty": 1
+    },
+    {
+      "id": "farmacia_05",
+      "deckId": "farmacia_saude",
+      "speaker": "Farmacêutica",
+      "promptPt": "Esse aqui é o mais barato. Quer levar?",
+      "promptEn": "This one is the cheapest. Do you want it?",
+      "audioKey": "farmacia_05_prompt",
+      "targetPt": "Quero sim. Como eu tomo?",
+      "acceptedVariants": [
+        "Como eu tomo esse remédio?",
+        "Como é que eu tomo?",
+        "Quero sim, como toma?",
+        "Vou levar. Como eu tomo?",
+        "Quantas vezes por dia?"
+      ],
+      "tapToBuildChunks": [
+        "Quero sim.",
+        "Como",
+        "eu tomo?"
+      ],
+      "distractorChunks": [
+        "eu pago?",
+        "Não quero"
+      ],
+      "hintEn": "Say yes, and ask how to take it.",
+      "difficulty": 1,
+      "curveballNextId": "farmacia_06"
+    },
+    {
+      "id": "farmacia_06",
+      "deckId": "farmacia_saude",
+      "speaker": "Farmacêutica",
+      "promptPt": "A dose tá na caixa. Se não melhorar, procura um médico, tá?",
+      "promptEn": "The dose is on the box. If it doesn't get better, see a doctor, okay?",
+      "audioKey": "farmacia_06_curveball",
+      "targetPt": "Tá bom, entendi. Obrigado!",
+      "acceptedVariants": [
+        "Tá bom, obrigado!",
+        "Tá bom, entendi. Obrigada!",
+        "Entendi, obrigado!",
+        "Tá certo, muito obrigado!",
+        "Pode deixar, obrigado!"
+      ],
+      "tapToBuildChunks": [
+        "Tá bom,",
+        "entendi.",
+        "Obrigado!"
+      ],
+      "distractorChunks": [
+        "Não entendi",
+        "de nada"
+      ],
+      "hintEn": "Say okay, got it, thanks.",
+      "difficulty": 1,
       "isCurveball": true
     }
   ]

@@ -1,0 +1,175 @@
+{
+  "id": "mercado_pix",
+  "title": "Mercado e Pix",
+  "subtitle": "Preço, CPF na nota e pagamento",
+  "context": "Você foi fazer umas compras. Pergunte o preço e responda às perguntas que todo caixa faz.",
+  "emoji": "🛒",
+  "cards": [
+    {
+      "id": "mercado_01",
+      "deckId": "mercado_pix",
+      "speaker": "Vendedor",
+      "promptPt": "Oi! Posso ajudar?",
+      "promptEn": "Hi! Can I help you?",
+      "audioKey": "mercado_01_prompt",
+      "targetPt": "Quanto custa esse aqui?",
+      "acceptedVariants": [
+        "Quanto custa?",
+        "Quanto é?",
+        "Quanto custa isso?",
+        "Quanto tá esse aqui?",
+        "Quanto é esse aqui?",
+        "Só tô olhando, obrigado"
+      ],
+      "tapToBuildChunks": [
+        "Quanto",
+        "custa",
+        "esse aqui?"
+      ],
+      "distractorChunks": [
+        "Onde",
+        "esse ônibus"
+      ],
+      "hintEn": "Ask how much this one costs.",
+      "difficulty": 1
+    },
+    {
+      "id": "mercado_02",
+      "deckId": "mercado_pix",
+      "speaker": "Caixa",
+      "promptPt": "Boa tarde! CPF na nota?",
+      "promptEn": "Good afternoon! Tax ID on the receipt?",
+      "audioKey": "mercado_02_prompt",
+      "targetPt": "Não precisa, obrigado",
+      "acceptedVariants": [
+        "Não, obrigado",
+        "Não precisa, obrigada",
+        "Sem CPF, obrigado",
+        "Hoje não, obrigado",
+        "Quero sim, por favor"
+      ],
+      "tapToBuildChunks": [
+        "Não precisa,",
+        "obrigado"
+      ],
+      "distractorChunks": [
+        "mais alto",
+        "por aqui"
+      ],
+      "hintEn": "Say no need, thanks. Cashiers ask for a CPF (tax ID) at almost every purchase.",
+      "difficulty": 1
+    },
+    {
+      "id": "mercado_03",
+      "deckId": "mercado_pix",
+      "speaker": "Caixa",
+      "promptPt": "Vai querer sacola?",
+      "promptEn": "Do you want a bag?",
+      "audioKey": "mercado_03_prompt",
+      "targetPt": "Quero uma, por favor",
+      "acceptedVariants": [
+        "Quero sim, por favor",
+        "Uma sacola, por favor",
+        "Quero, por favor",
+        "Não precisa, obrigado",
+        "Não, obrigado"
+      ],
+      "tapToBuildChunks": [
+        "Quero",
+        "uma,",
+        "por favor"
+      ],
+      "distractorChunks": [
+        "Quanto",
+        "de nada"
+      ],
+      "hintEn": "Ask for one bag, please.",
+      "difficulty": 1
+    },
+    {
+      "id": "mercado_04",
+      "deckId": "mercado_pix",
+      "speaker": "Caixa",
+      "promptPt": "Como vai pagar? Débito ou crédito?",
+      "promptEn": "How will you pay? Debit or credit?",
+      "audioKey": "mercado_04_prompt",
+      "targetPt": "No débito, por favor",
+      "acceptedVariants": [
+        "No crédito, por favor",
+        "Débito, por favor",
+        "Crédito, por favor",
+        "No Pix, por favor",
+        "Vou pagar no Pix",
+        "Vou pagar no débito"
+      ],
+      "tapToBuildChunks": [
+        "No",
+        "débito,",
+        "por favor"
+      ],
+      "distractorChunks": [
+        "sem",
+        "troco"
+      ],
+      "hintEn": "Say debit, please.",
+      "difficulty": 1,
+      "curveballNextId": "mercado_05"
+    },
+    {
+      "id": "mercado_05",
+      "deckId": "mercado_pix",
+      "speaker": "Caixa",
+      "promptPt": "Ih, o cartão não passou. Tem outra forma de pagamento?",
+      "promptEn": "Oh, the card didn't go through. Do you have another way to pay?",
+      "audioKey": "mercado_05_curveball",
+      "targetPt": "Posso pagar no Pix?",
+      "acceptedVariants": [
+        "Aceita Pix?",
+        "Vocês aceitam Pix?",
+        "Pode ser no Pix?",
+        "Posso pagar com Pix?",
+        "Vou pagar no Pix então",
+        "Posso pagar em dinheiro?"
+      ],
+      "tapToBuildChunks": [
+        "Posso",
+        "pagar",
+        "no Pix?"
+      ],
+      "distractorChunks": [
+        "amanhã",
+        "esperar"
+      ],
+      "hintEn": "Ask if you can pay with Pix, Brazil's instant payment.",
+      "difficulty": 2,
+      "isCurveball": true
+    },
+    {
+      "id": "mercado_06",
+      "deckId": "mercado_pix",
+      "speaker": "Caixa",
+      "promptPt": "Pode sim! É só apontar o celular pro código.",
+      "promptEn": "Sure! Just point your phone at the code.",
+      "audioKey": "mercado_06_prompt",
+      "targetPt": "Pronto, já paguei",
+      "acceptedVariants": [
+        "Pronto, paguei",
+        "Já paguei",
+        "Pronto, já fiz o Pix",
+        "Já paguei, obrigado",
+        "Pronto, já foi"
+      ],
+      "tapToBuildChunks": [
+        "Pronto,",
+        "já",
+        "paguei"
+      ],
+      "distractorChunks": [
+        "ainda não",
+        "esqueci"
+      ],
+      "hintEn": "Say done, you've paid.",
+      "difficulty": 1
+    }
+  ]
+}
