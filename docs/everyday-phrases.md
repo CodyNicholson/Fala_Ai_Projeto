@@ -16,21 +16,23 @@ Lessons cover what a person in Brazil says and hears on an ordinary day. This pa
 | Not following | entendo 360, entendi 703, devagar 1237 |
 | Spoken short forms | pra 101, tá 363, pro 702, né 981 |
 
+**Phrases.** Counting whole short lines in a sample of [OpenSubtitles 2018 pt_br](https://object.pouta.csc.fi/OPUS-OpenSubtitles/v2018/mono/pt_br.txt.gz) (6 million lines, every fourth line from the start of the file) gives these as the most frequent useful ones: "tudo bem", "não sei", "por favor", "o que é isso?", "com licença", "o que foi?", "boa noite", "sinto muito", "bom dia", "o que aconteceu?", "não se preocupe", "isso mesmo", "eu também", "muito obrigado", "acho que sim", "com certeza", "de nada", "até mais", "só isso". All of them are in the lessons. Of the 100 most frequent phrases, 47 are covered. Most of the rest are film lines ("cale a boca", "quem é você") or formal ones ("sim, senhor").
+
 **Situations.**
 
 - Paying: Pix is used by 76.4% of Brazilians, debit cards by 69.1%, cash by 68.9% ([Central Bank survey, 2024](https://www.infomoney.com.br/?p=2691240)). Checkout has fixed questions: "CPF na nota?", "Débito ou crédito?" ([The Brazilian Ways](https://thebrazilianways.com/?p=107581)).
 - Messaging: 97% of WhatsApp users open it every day, and 80% send voice messages ([Opinion Box, 2025](https://canaltech.com.br/apps/o-que-os-brasileiros-mais-fazem-no-whatsapp-segundo-pesquisa/)).
 - Phrasebooks agree on greetings, asking to repeat or slow down, directions, prices, ordering and the check ([Speaking Brazilian](https://www.speakingbrazilian.com/survival-phrases/), [StoryLearning](https://storylearning.com/learn/portuguese/portuguese-tips/brazilian-portuguese-phrases)).
 
-**Limits.** The ranking counts single words, not phrases, and subtitles are scripted. The word "pix" ranks low because the list is from 2018, before Pix existed. Choosing the phrases and ordering the decks was a judgment made from this evidence. A native speaker has not reviewed them.
+**Limits.** Subtitles are scripted, and the phrase sample may lean toward older films. The word "pix" ranks low because the list is from 2018, before Pix existed. Choosing the phrases and ordering the decks was a judgment made from this evidence. A native speaker has not reviewed them.
 
 ## Result
 
 | | Before | Now |
 | --- | --- | --- |
-| Lessons / cards | 3 / 6 | 11 / 66 |
-| Average answer length | 9.2 words | 4.7 words |
-| Answer words in the 2,000 most common | 82% | 91% |
+| Lessons / cards | 3 / 6 | 12 / 75 |
+| Average answer length | 9.2 words | 4.6 words |
+| Answer words in the 2,000 most common | 82% | 92% |
 | Answer words in the 5,000 most common | 87% | 96% |
 
 ## Rules for new cards

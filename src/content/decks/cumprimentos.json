@@ -62,10 +62,37 @@
     {
       "id": "cumprimentos_03",
       "deckId": "cumprimentos",
+      "speaker": "Vizinha",
+      "promptPt": "Acho que a gente não se conhece. Qual é o seu nome?",
+      "promptEn": "I don't think we've met. What's your name?",
+      "audioKey": "cumprimentos_03_prompt",
+      "targetPt": "Meu nome é Alex, e o seu?",
+      "acceptedVariants": [
+        "Meu nome é Alex",
+        "Eu sou o Alex, e você?",
+        "Eu sou a Alex, e você?",
+        "Me chamo Alex, e você?",
+        "Oi, meu nome é Alex, e o seu?"
+      ],
+      "tapToBuildChunks": [
+        "Meu nome é",
+        "Alex,",
+        "e o seu?"
+      ],
+      "distractorChunks": [
+        "Sou de",
+        "e a conta?"
+      ],
+      "hintEn": "Say your name is Alex and ask for theirs. In real life, swap in your own name.",
+      "difficulty": 1
+    },
+    {
+      "id": "cumprimentos_04",
+      "deckId": "cumprimentos",
       "speaker": "Amiga",
       "promptPt": "Esse aqui é o Pedro, meu amigo.",
       "promptEn": "This is Pedro, my friend.",
-      "audioKey": "cumprimentos_03_prompt",
+      "audioKey": "cumprimentos_04_prompt",
       "targetPt": "Prazer em te conhecer",
       "acceptedVariants": [
         "Prazer!",
@@ -86,15 +113,15 @@
       ],
       "hintEn": "Say it's nice to meet him.",
       "difficulty": 1,
-      "curveballNextId": "cumprimentos_04"
+      "curveballNextId": "cumprimentos_05"
     },
     {
-      "id": "cumprimentos_04",
+      "id": "cumprimentos_05",
       "deckId": "cumprimentos",
       "speaker": "Pedro",
       "promptPt": "O prazer é meu! Você é daqui mesmo?",
       "promptEn": "The pleasure is mine! Are you from around here?",
-      "audioKey": "cumprimentos_04_curveball",
+      "audioKey": "cumprimentos_05_curveball",
       "targetPt": "Não sou daqui, tô aprendendo português",
       "acceptedVariants": [
         "Não, tô aprendendo português",
@@ -118,12 +145,12 @@
       "isCurveball": true
     },
     {
-      "id": "cumprimentos_05",
+      "id": "cumprimentos_06",
       "deckId": "cumprimentos",
       "speaker": "Vizinha",
       "promptPt": "Muito obrigada pela ajuda, viu?",
       "promptEn": "Thanks a lot for the help, okay?",
-      "audioKey": "cumprimentos_05_prompt",
+      "audioKey": "cumprimentos_06_prompt",
       "targetPt": "De nada, imagina!",
       "acceptedVariants": [
         "Imagina!",
@@ -145,12 +172,12 @@
       "difficulty": 1
     },
     {
-      "id": "cumprimentos_06",
+      "id": "cumprimentos_07",
       "deckId": "cumprimentos",
       "speaker": "Colega",
       "promptPt": "Bom, já vou indo. A gente se fala!",
       "promptEn": "Well, I'm heading out. Talk soon!",
-      "audioKey": "cumprimentos_06_prompt",
+      "audioKey": "cumprimentos_07_prompt",
       "targetPt": "Tchau, até mais!",
       "acceptedVariants": [
         "Até mais!",

@@ -163,9 +163,9 @@ describe('sm2Scheduler', () => {
 describe('scenarioValidator & DeckRegistry', () => {
   it('validates every registered deck and audio key', () => {
     const decks = getAllDecks();
-    expect(decks).toHaveLength(11);
-    expect(getAllCards()).toHaveLength(66);
-    expect(AUDIO_ASSET_KEYS).toHaveLength(66);
+    expect(decks).toHaveLength(12);
+    expect(getAllCards()).toHaveLength(75);
+    expect(AUDIO_ASSET_KEYS).toHaveLength(75);
 
     const results = validateAllRegisteredDecks(AUDIO_ASSET_KEY_SET);
     for (const [deckId, result] of Object.entries(results)) {

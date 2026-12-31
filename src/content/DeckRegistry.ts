@@ -1,5 +1,6 @@
 import cumprimentosDeck from './decks/cumprimentos.json';
 import naoEntendiDeck from './decks/nao_entendi.json';
+import reacoesDeck from './decks/reacoes.json';
 import padariaBotafogoDeck from './decks/padaria_botafogo.json';
 import mercadoPixDeck from './decks/mercado_pix.json';
 import restauranteBarDeck from './decks/restaurante_bar.json';
@@ -20,15 +21,24 @@ export const AUDIO_ASSET_KEYS = [
   'cumprimentos_01_prompt',
   'cumprimentos_02_prompt',
   'cumprimentos_03_prompt',
-  'cumprimentos_04_curveball',
-  'cumprimentos_05_prompt',
+  'cumprimentos_04_prompt',
+  'cumprimentos_05_curveball',
   'cumprimentos_06_prompt',
+  'cumprimentos_07_prompt',
   'nao_entendi_01_prompt',
   'nao_entendi_02_curveball',
   'nao_entendi_03_prompt',
   'nao_entendi_04_prompt',
   'nao_entendi_05_prompt',
   'nao_entendi_06_curveball',
+  'reacoes_01_prompt',
+  'reacoes_02_curveball',
+  'reacoes_03_prompt',
+  'reacoes_04_curveball',
+  'reacoes_05_prompt',
+  'reacoes_06_prompt',
+  'reacoes_07_prompt',
+  'reacoes_08_prompt',
   'padaria_01_prompt',
   'padaria_02_curveball',
   'padaria_03_prompt',
@@ -93,6 +103,7 @@ export const AUDIO_ASSET_KEY_SET: ReadonlySet<string> = new Set<string>(AUDIO_AS
 const REGISTERED_DECKS: ScenarioDeck[] = [
   cumprimentosDeck as ScenarioDeck,
   naoEntendiDeck as ScenarioDeck,
+  reacoesDeck as ScenarioDeck,
   padariaBotafogoDeck as ScenarioDeck,
   mercadoPixDeck as ScenarioDeck,
   restauranteBarDeck as ScenarioDeck,
